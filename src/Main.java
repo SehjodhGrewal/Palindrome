@@ -2,7 +2,7 @@
  * MAIN CLASS - UseCase4PalindromeCheckerApp
  * Use Case 4: Character Array Based Validation
  */
-public class dev {
+public class Main {
     public static void main(String[] args) {
         // Declare and initialize the input string
         String input = "radar";
